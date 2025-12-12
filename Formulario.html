@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Encuesta</title>
+    <link rel="stylesheet" href="CSS/Formulario.css">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav>
+        <a href="Introduccion.html">Inicio</a>
+        <a href="Historia.html">Historia</a>
+        <a href="Generos.html">Géneros</a>
+        <a href="Galeria.html">DJs/Festivales</a>
+        <a href="Canciones.html">Canciones</a>
+        <a href="Multimedia.html">Multimedia</a>
+        <a href="Formulario.html">Formulario</a>
+        <a href="login.php">Tienda</a>
+    </nav>
+
+    <!-- FORMULARIO -->
+    <form action="#" method="post">
+        <h2>Formulario de Encuesta de Música Electrónica</h2>
+
+        <!-- Preguntas -->
+        <label for="genero">1. ¿Cuál es tu género favorito de música electrónica?</label>
+        <select id="genero" name="genero" required>
+            <option value="">--Selecciona una opción--</option>
+            <option value="house">House</option>
+            <option value="techno">Techno</option>
+            <option value="trance">Trance</option>
+            <option value="dubstep">Dubstep</option>
+            <option value="electro">Electro</option>
+            <option value="otro">Otro</option>
+        </select>
+
+        <label>2. ¿Has asistido alguna vez a un festival?</label>
+        <input type="radio" id="festival_si" name="festival" value="si" required>
+        <label for="festival_si">Sí</label>
+        <input type="radio" id="festival_no" name="festival" value="no">
+        <label for="festival_no">No</label>
+
+        <label for="frecuencia">3. ¿Con qué frecuencia escuchas música electrónica?</label>
+        <select id="frecuencia" name="frecuencia" required>
+            <option value="">--Selecciona una opción--</option>
+            <option value="diario">Diario</option>
+            <option value="semanal">Semanal</option>
+            <option value="mensual">Mensual</option>
+            <option value="rara_vez">Rara vez</option>
+        </select>
+
+        <label for="dj_favorito">4. ¿Quién es tu DJ o productor favorito?</label>
+        <input type="text" id="dj_favorito" name="dj_favorito" placeholder="Escribe aquí..." required>
+
+        <label>5. ¿Prefieres escuchar música en vivo o en streaming?</label>
+        <input type="radio" id="en_vivo" name="preferencia" value="en_vivo" required>
+        <label for="en_vivo">En vivo</label>
+        <input type="radio" id="streaming" name="preferencia" value="streaming">
+        <label for="streaming">Streaming</label>
+
+        <label>6. ¿Qué aspecto disfrutas más de los festivales?</label>
+        <input type="checkbox" id="musica" name="aspecto" value="musica">
+        <label for="musica">Música</label>
+        <input type="checkbox" id="luces" name="aspecto" value="luces">
+        <label for="luces">Luces y Visuales</label>
+        <input type="checkbox" id="ambiente" name="aspecto" value="ambiente">
+        <label for="ambiente">Ambiente</label>
+        <input type="checkbox" id="gente" name="aspecto" value="gente">
+        <label for="gente">Conocer gente</label>
+
+        <label for="festival_favorito">7. ¿Cuál es tu festival favorito?</label>
+        <input type="text" id="festival_favorito" name="festival_favorito" placeholder="Escribe aquí..." required>
+
+        <label>8. ¿Estás suscrito a alguna plataforma de música?</label>
+        <input type="radio" id="suscrito_si" name="suscrito" value="si" required>
+        <label for="suscrito_si">Sí</label>
+        <input type="radio" id="suscrito_no" name="suscrito" value="no">
+        <label for="suscrito_no">No</label>
+
+        <label>9. ¿Qué elementos hacen que una canción electrónica sea buena?</label>
+        <input type="checkbox" id="ritmo" name="elementos" value="ritmo">
+        <label for="ritmo">Ritmo</label>
+        <input type="checkbox" id="melodia" name="elementos" value="melodia">
+        <label for="melodia">Melodía</label>
+        <input type="checkbox" id="bass" name="elementos" value="bass">
+        <label for="bass">Bass</label>
+        <input type="checkbox" id="voces" name="elementos" value="voces">
+        <label for="voces">Voces</label>
+        <input type="checkbox" id="efectos" name="elementos" value="efectos">
+        <label for="efectos">Efectos</label>
+
+        <label for="comentarios">10. Comentarios o sugerencias:</label>
+        <textarea id="comentarios" name="comentarios" rows="4" placeholder="Escribe aquí..."></textarea>
+
+        <button type="submit">Enviar Encuesta</button>
+    </form>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Música Electrónica - Todos los derechos reservados</p>
+        <p>Síguenos en: 
+            <a href="https://www.instagram.com/jehysonmj/" target="_blank">Instagram</a> | 
+            <a href="https://www.facebook.com/jehyson.martinezjimenez?locale=es_LA" target="_blank">Facebook</a> | 
+            <a href="https://www.youtube.com/@jehysonmj5150" target="_blank">YouTube</a>
+        </p>
+    </footer>
+
+    <!--Elementos HTML Utilizados en la Página
+    <!DOCTYPE html> - Declara el tipo de documento como HTML5
+    <html> - Elemento raíz que contiene todo el contenido HTML
+    <head> - Contiene metadatos e información sobre el documento
+    <meta> - Define metadatos como el conjunto de caracteres UTF-8
+    <title> - Establece el título de la página que aparece en la pestaña del navegador
+    <style> - Contiene reglas CSS para estilizar la página
+    <body> - Contiene todo el contenido visible de la página
+    <nav> - Define una sección de navegación con enlaces
+    <a> - Crea enlaces hipertexto a otras páginas
+    <form> - Crea un formulario para recoger datos del usuario
+    <h2> - Define un encabezado de segundo nivel
+    <label> - Asocia texto descriptivo con elementos de formulario
+    <select> - Crea una lista desplegable de opciones
+    <option> - Define opciones dentro de un elemento select
+    <input> - Crea campos de entrada (texto, radio, checkbox)
+    <textarea> - Crea un área de texto multilínea para comentarios
+    <button> - Crea un botón para enviar el formulario
+    <ul> - Crea una lista no ordenada
+    <li> - Define elementos individuales de una lista
+    <code> - Muestra texto como código de programación
+    <footer> - Define el pie de página de la página
+    <p> - Define un párrafo de texto-->
+</body>
+</html>
